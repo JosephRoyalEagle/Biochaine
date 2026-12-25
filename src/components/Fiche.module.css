@@ -1,0 +1,23 @@
+.fiche { --teinte: var(--color-animal); position: relative; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--color-line); background: var(--color-panel); }
+.arbres { --teinte: var(--color-arbre); }
+.fleurs { --teinte: var(--color-fleur); }
+.fiche::after { content: ""; position: absolute; top: 100%; left: 50%; width: 2px; height: 56px; background: var(--teinte); }
+.fiche:last-child::after { display: none; }
+.fiche:nth-child(even) .photo { order: 2; }
+.photo { display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; }
+.corps { display: flex; flex-direction: column; justify-content: center; padding: 48px; }
+.nom { margin: 0 0 6px; font-size: clamp(24px, 2.6vw, 34px); }
+.latin { margin: 0 0 24px; color: var(--teinte); font-size: 18px; }
+.texte { margin: 0 0 24px; }
+.reperes { margin: 0 0 28px; padding: 0; list-style: none; }
+.reperes li { padding: 10px 0; border-top: 1px solid var(--color-line); font-size: 16px; }
+.reperes strong { display: inline-block; min-width: 76px; color: var(--color-muted); font-weight: 500; }
+.chaine { padding: 14px 16px; background: var(--color-ground); }
+.chaine p { margin: 0; color: var(--color-muted); font-family: var(--font-mono); font-size: 14px; }
+.empreinte { color: var(--teinte); }
+@media (max-width: 860px) {
+  .fiche { grid-template-columns: 1fr; }
+  .fiche:nth-child(even) .photo { order: 0; }
+  .photo { height: 340px; min-height: 0; }
+  .corps { padding: 28px 22px; }
+}

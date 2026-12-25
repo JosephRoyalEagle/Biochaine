@@ -1,0 +1,4 @@
+.pied { border-top: 1px solid var(--color-line); }
+.contenu { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 40px; padding-top: 36px; padding-bottom: 44px; }
+.nom { margin: 0; font-family: var(--font-title); font-weight: 600; }
+.note { margin: 0; color: var(--color-muted); font-size: 16px; }

@@ -1,0 +1,9 @@
+.entete { border-bottom: 1px solid var(--color-line); }
+.barre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 18px; padding-bottom: 18px; }
+.marque { display: flex; align-items: center; gap: 12px; }
+.logo { width: 34px; height: 34px; }
+.nom { color: var(--color-text); font-family: var(--font-title); font-size: 17px; font-weight: 600; text-decoration: none; }
+.menu { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.menu a { padding: 4px 0; border-bottom: 2px solid transparent; color: var(--color-muted); font-size: 16px; font-weight: 500; text-decoration: none; }
+.menu a:hover { color: var(--color-text); }
+.menu a:global(.active) { border-bottom-color: var(--color-animal); color: var(--color-text); }

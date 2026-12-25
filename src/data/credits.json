@@ -1,0 +1,74 @@
+[
+  {
+    "id": "axolotl",
+    "auteur": "LoKiLeCh",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg"
+  },
+  {
+    "id": "leopard",
+    "auteur": "Domaine public",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amur_Leopard,_Kedrovaya_Pad_Nature_Reserve.jpg"
+  },
+  {
+    "id": "okapi",
+    "auteur": "Daniel Jolivet",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+  },
+  {
+    "id": "kakapo",
+    "auteur": "Department of Conservation",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg"
+  },
+  {
+    "id": "baobab",
+    "auteur": "Bernard Gagnon",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri04.jpg"
+  },
+  {
+    "id": "dragonnier",
+    "auteur": "Alex38",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg"
+  },
+  {
+    "id": "wollemi",
+    "auteur": "AndyScott",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wakehurst_Place_woodland_Wollemi_pine.jpg"
+  },
+  {
+    "id": "eucalyptus",
+    "auteur": "Bruceanthro",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:EucalyptusDeglupta_TallTree.jpg"
+  },
+  {
+    "id": "rafflesia",
+    "auteur": "LukeTriton",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rafflesia_arnoldii,_Sumatra.jpg"
+  },
+  {
+    "id": "arum",
+    "auteur": "Sailing moose",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_(corpse_flower)_-_2.jpg"
+  },
+  {
+    "id": "jade",
+    "auteur": "andrewholle",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Strongylodon_macrobotrys,_Bagong_Silang,_Los_Ba%C3%B1os,_Laguna,_Philippines_1.jpg"
+  },
+  {
+    "id": "lotier",
+    "auteur": "JGkatz",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lotus_Berthelotii.jpg"
+  }
+]

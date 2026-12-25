@@ -1,0 +1,10 @@
+/* Projection isométrique : l'arête mesure la moitié de la hauteur du cube. */
+.scene { position: relative; width: 100%; max-width: 500px; margin: 0 auto; }
+.cube { position: relative; width: 100%; aspect-ratio: 1.732 / 2; animation: flotte 9s ease-in-out infinite; }
+.face { position: absolute; width: 57.735%; height: 50%; max-width: none; object-fit: cover; transform-origin: 0 0; }
+.dessus { left: 0; top: 25%; transform: matrix(.866, -.5, .866, .5, 0, -6); border: 2px solid var(--color-animal); }
+.gauche { left: 0; top: 25%; transform: matrix(.866, .5, 0, 1, -5, 3); border: 2px solid var(--color-arbre); object-position: 50% 45%; }
+.droite { left: 50%; top: 50%; transform: matrix(.866, -.5, 0, 1, 5, 3); border: 2px solid var(--color-fleur); }
+@keyframes flotte { 50% { transform: translateY(-14px); } }
+@media (prefers-reduced-motion: reduce) { .cube { animation: none; } }
+@media (max-width: 860px) { .scene { max-width: 360px; } }

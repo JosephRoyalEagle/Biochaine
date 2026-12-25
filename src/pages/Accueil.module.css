@@ -1,0 +1,21 @@
+/* Trame isométrique, dans le même angle que le cube. */
+.ouverture { border-bottom: 1px solid var(--color-line); background-image: repeating-linear-gradient(30deg, var(--color-grid) 0 1px, transparent 1px 48px), repeating-linear-gradient(-30deg, var(--color-grid) 0 1px, transparent 1px 48px); }
+.scene { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 48px; padding-top: 64px; padding-bottom: 72px; }
+.titre { margin: 0 0 24px; font-size: clamp(38px, 5.4vw, 70px); }
+.intro { max-width: 30em; margin: 0 0 32px; color: var(--color-soft); font-size: 20px; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.famille { padding-top: 80px; }
+.entete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 40px; margin-bottom: 28px; }
+.nom { margin: 0; font-size: clamp(26px, 3vw, 38px); }
+.phrase { max-width: 32em; margin: 0; color: var(--color-muted); }
+.chaine { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.etat { margin-top: 104px; padding: 80px 0; background: var(--color-fleur); color: var(--color-ground); }
+.colonnes { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px 64px; }
+.etat h2 { margin: 0; font-size: clamp(26px, 3.4vw, 44px); }
+.etat p { font-weight: 500; }
+@media (max-width: 1000px) { .chaine { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) {
+  .scene { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 48px; }
+  .colonnes { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) { .chaine { grid-template-columns: 1fr; } }

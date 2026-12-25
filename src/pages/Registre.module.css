@@ -1,0 +1,13 @@
+.titre { padding: 72px 0 40px; }
+.titre h1 { margin: 0 0 16px; font-size: clamp(36px, 6vw, 72px); }
+.phrase { max-width: 34em; margin: 0; color: var(--color-muted); font-size: 20px; }
+.explication { max-width: 42em; margin-bottom: 64px; }
+.table { width: 100%; margin: 0 0 72px; border-collapse: collapse; text-align: left; }
+.table th, .table td { padding: 12px 16px 12px 0; border: 0; border-bottom: 1px solid var(--color-line); vertical-align: top; }
+.table th { color: var(--color-muted); font-weight: 500; }
+.table code { color: var(--color-arbre); font-family: var(--font-mono); font-size: 14px; overflow-wrap: anywhere; }
+.note { color: var(--color-muted); font-size: 16px; }
+.credits { columns: 2; column-gap: 48px; margin: 0 0 32px; padding: 0; list-style: none; }
+.credits li { break-inside: avoid; padding: 6px 0; font-size: 16px; }
+.note:last-child { margin-bottom: 96px; }
+@media (max-width: 700px) { .credits { columns: 1; } }
